@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Blog: Single Column
- * Slug: pixelated/single-blog-column
- * Categories: pixelated
+ * Slug: Pixelated/single-blog-column
+ * Categories: Pixelated
  * Description: All blog posts: Single column
  * Keywords: Single blog column
  */

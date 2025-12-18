@@ -1,7 +1,7 @@
 <?php
 /**
  * Title: Hidden Comments
- * Slug: pixelated/hidden-comments
+ * Slug: Pixelated/hidden-comments
  * Inserter: no
  */
 ?>

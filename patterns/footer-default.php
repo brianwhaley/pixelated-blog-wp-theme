@@ -1,7 +1,7 @@
 <?php
 /**
  * Title: Default Footer
- * Slug: pixelated/footer-default
+ * Slug: Pixelated/footer-default
  * Categories: footer
  * Block Types: core/template-part/footer
  */

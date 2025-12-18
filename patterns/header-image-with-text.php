@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Header Image With Text
- * Slug: pixelated/header-image-with-text
- * Categories: pixelated
+ * Slug: Pixelated/header-image-with-text
+ * Categories: Pixelated
  * Description: Header Image With Text on
  * Keywords: header-image-with-text
  */

@@ -1,8 +1,8 @@
 <?php
 /**
  * Title: Instagram Image Feed Section
- * Slug: pixelated/instagram-image-feed-section
- * Categories: pixelated
+ * Slug: Pixelated/instagram-image-feed-section
+ * Categories: Pixelated
  * Description: Instagram Image Feed Section
  * Keywords: Instagram Image Feed Section
  */
